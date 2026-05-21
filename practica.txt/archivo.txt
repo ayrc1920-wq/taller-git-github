@@ -1,0 +1,5 @@
+Mi primera pr ctica con Git y GitHub.
+nombre 
+cursos
+fecha
+estoy aprendiendo a usar control de versiones
