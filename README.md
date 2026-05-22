@@ -7,7 +7,7 @@ Este repositorio fue creado como práctica de clase.
 
 ## Integrante
 
-- Nombre del estudiante
+-Anderson reyes
 
 ## Comandos aprendidos
 
